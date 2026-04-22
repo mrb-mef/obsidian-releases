@@ -19250,3 +19250,10 @@
     "repo": "santiyounger/wpm-reading-time"
   }
 ]
+  {
+    "id": "obsidian-linkedin-copy",
+    "name": "LinkedIn Copy",
+    "author": "Martin Boyer",
+    "description": "Copy your markdown selection as LinkedIn-formatted Unicode text.",
+    "repo": "YOUR_GITHUB_USERNAME/obsidian-linkedin-copy"
+  }
